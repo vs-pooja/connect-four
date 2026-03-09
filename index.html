@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect Four</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container glass-panel start-screen">
+        <header>
+            <h1 class="bright-blue-title">Connect Four</h1>
+            <p>Choose your game mode</p>
+        </header>
+
+        <div class="mode-selection">
+            <button onclick="window.location.href='game.html?mode=single'" class="btn big-btn single-player-btn">Single Player</button>
+            <button onclick="window.location.href='game.html?mode=multi'" class="btn big-btn two-player-btn">Two Player</button>
+        </div>
+    </div>
+
+    <div class="made-by-int">made by int</div>
+
+</body>
+</html>
